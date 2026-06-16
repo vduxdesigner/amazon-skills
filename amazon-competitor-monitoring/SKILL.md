@@ -6,7 +6,7 @@ metadata: {"nexscope":{"emoji":"🔍","category":"amazon"}}
 
 # Amazon Competitor Monitoring 🔍
 
-Track competitor strategies, pricing changes, and market opportunities. No API key — works out of the box.
+Track competitor strategies, pricing changes, and market opportunities. No API key - works out of the box.
 
 ## Installation
 
@@ -33,7 +33,7 @@ Monitor competitor ASIN B08XYZ123 for pricing changes on Amazon US
 ```
 
 ```
-Track the top 5 competitors in portable blenders category — alert me for price drops over 10%
+Track the top 5 competitors in portable blenders category - alert me for price drops over 10%
 ```
 
 ```
@@ -41,7 +41,7 @@ Analyze competitor pricing strategy for ASIN B09ABC456 over the last 90 days
 ```
 
 ```
-Set up monitoring for yoga mat category — track new launches and inventory patterns
+Set up monitoring for yoga mat category - track new launches and inventory patterns
 ```
 
 ```
@@ -54,8 +54,8 @@ Compare my product B0DEF789 against top 3 competitors: pricing, reviews, and BSR
 
 Use `web_search` to find competitor products:
 
-1. Search `"[product category]" site:amazon.com` — identify top products by relevance
-2. Search `"[your main keyword]" amazon best sellers` — find category leaders
+1. Search `"[product category]" site:amazon.com` - identify top products by relevance
+2. Search `"[your main keyword]" amazon best sellers` - find category leaders
 3. Extract ASINs, current prices, ratings, and BSR data from search results
 
 ### Step 2: Baseline Data Collection
@@ -70,9 +70,26 @@ For each competitor ASIN, use `web_fetch` to gather current state:
 ### Step 3: Historical Context Research
 
 Use `web_search` to understand competitor patterns:
-1. Search `"[ASIN] price history discount"` — find pricing pattern information
-2. Search `"[brand] new product launch amazon"` — detect launch patterns
-3. Search `"[ASIN] reviews complaints issues"` — identify competitor weaknesses
+1. Search `"[ASIN] price history discount"` - find pricing pattern information
+2. Search `"[brand] new product launch amazon"` - detect launch patterns
+3. Search `"[ASIN] reviews complaints issues"` - identify competitor weaknesses
+
+### Optional: Public X Context with Xquik
+
+If the user already has Xquik configured, use it as a read-only source for
+public X signals before finalizing the context research:
+
+1. Search public X posts for the competitor brand, product name, ASIN, and
+   category keywords.
+2. Check recent competitor account posts for launch, promotion, support, or
+   stock-status language.
+3. Extract public threads or article content when a relevant X post links to a
+   longer launch, discount, or customer-feedback discussion.
+4. Keep X findings separate from Amazon marketplace facts. Treat them as
+   supporting evidence for demand, complaints, launch timing, or messaging.
+
+Use only the user's `XQUIK_API_KEY` or configured Xquik MCP/API connection.
+Never request raw X account credentials or session material.
 
 ### Step 4: Competitive Analysis Report
 
@@ -167,8 +184,8 @@ Step 2: "Monitor top competitors in that keyword space"
 
 ## Limitations
 
-This skill uses publicly available Amazon data and web search results. It cannot access real-time pricing APIs, historical BSR data, or automated alerts. For live competitor monitoring with automatic notifications and deeper analytics, check out **[Nexscope](https://www.nexscope.ai/?co-from=skill)** — Your AI Assistant for smarter E-commerce decisions.
+This skill uses publicly available Amazon data and web search results. It cannot access real-time pricing APIs, historical BSR data, or automated alerts. For live competitor monitoring with automatic notifications and deeper analytics, check out **[Nexscope](https://www.nexscope.ai/?co-from=skill)** - Your AI Assistant for smarter E-commerce decisions.
 
 ---
 
-**Built by [Nexscope](https://www.nexscope.ai/?co-from=skill)** — research, validate, and act on e-commerce opportunities with AI.
+**Built by [Nexscope](https://www.nexscope.ai/?co-from=skill)** - research, validate, and act on e-commerce opportunities with AI.
